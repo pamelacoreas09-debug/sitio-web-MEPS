@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    color: #004d40;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+header img {
+    height: 90px; /* Tamaño aumentado */
+    border-radius: 50%; /* Hace la imagen circular */
+}
+.title-container {
+    padding: 10px;
+    border-radius: 5px;
+}
+main {
+    padding: 20px;
+    display: flex;
+}
+.info-section-enlace{
+    background-color: #b2dfdb;
+    width: 700px;
+    padding-left: 10px;
+    text-align: center;
+    padding-bottom: 20px;
+    margin-left: 80px;
+}
+.arrow{
+    margin: 0%;
+    font-size: 50px;
+}
+.boton-descargar-app{
+    background: linear-gradient(to right, rgb(191, 7, 148), rgb(1, 122, 116));
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.boton-descargar-app:hover{
+    transform: scale(1.1);
+    transition: background-color 0.3s, transform 0.3s;
+    background: purple;
+}
+
+.info-section-registro-sesion{
+    background-color: #b2dfdb;
+    margin-left: 10px;
+    width: 400px;
+}
+.contactanos{
+    font-size: 20px;
+    text-align: end;
+    margin-right: 200px;
+}
+.enlace-contactanos:hover{
+    color: black;
+    transform: scale(1.1);
+    font-size: 21px;
+}
+.crear-cuenta-app{
+    text-align: center;
+}
+.boton-crear-cuenta-sesion{
+    margin-left: 35%;
+    background: linear-gradient(to right, rgb(101, 0, 178), rgb(73, 134, 203));
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.boton-crear-cuenta-sesion:hover{
+    background: purple;
+    transform: scale(1.1);
+}
+.inicia-sesion-app{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.button-container {
+    text-align: left;
+    margin: 20px;
+}
+.button-container button {
+    background-color: #00796b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+.button-container button:hover {
+    background-color: #004d40;
+    transform: scale(1.1);
+}

@@ -1,0 +1,133 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    color: #004d40;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header img {
+    margin-right: 20px;
+    height: 90px; /* Tamaño aumentado */
+    border-radius: 50%; /* Hace la imagen circular */
+}
+.title-container {
+    padding: 10px;
+    border-radius: 5px;
+}
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer; /* para que el icono resalte al pasar el cursor */
+}
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #004d40;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+/* estilos de los enlaces de la barra lateral */
+.sidebar a {
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #00796b; /* resaltará el fondo de la barra lateral al pasar el cursor */
+}
+/* cuando la barra lateral se cierre */
+.sidebar .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+main {
+    padding: 20px;
+}
+.button {
+    background-color: #004d40;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 15px;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* cuando el cursor
+    pase sobre el boton, este tendrá un efecto FLUIDO al aumentar su tamaño */
+}
+.button:hover {
+    background-color: #00796b;
+    transform: scale(1.1);
+}
+.info-section {
+    background-color: #b2dfdb;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.info-section h2 {
+    color: #004d40;
+}
+.info-section p {
+    line-height: 1.6;
+    font-size: 18px;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+ul li {
+    background-color: #80cbc4;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.subtitle {
+    font-size: 18px;
+    color: #b2dfdb;
+    margin-top: -10px;
+}
+.footer{
+    text-align: center;
+    font-size: 18px;
+}
+.division-logo-pie-de-pagina{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo-pie-de-pagina{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}

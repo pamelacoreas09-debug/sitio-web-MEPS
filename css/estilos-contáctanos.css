@@ -1,0 +1,79 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    color: #004d40;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+header img {
+    height: 90px; /* Tamaño aumentado */
+    border-radius: 50%; /* Hace la imagen circular */
+}
+.title-container {
+    padding: 10px;
+    border-radius: 5px;
+}
+main {
+    padding: 20px;
+    height: 100%;
+}
+.info-section {
+    background-color: #b2dfdb;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.info-section h2 {
+    color: #004d40;
+    font-size: 2em;
+}
+
+.content-imagenes{
+    background: #b2dfdb;
+    display: flex;
+    height: 100%;
+    padding: 10px;
+    margin-top: 20px;
+}
+.articulo-imagenes{
+    margin: 10px;
+    margin-left: 100px;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    width: 100px;
+}
+
+.imagen-contactos{
+    margin: 20px;
+    height: 60px;
+}
+.imagen-contactos:hover{
+    transform: scale(1.2);
+    transition: 0.5s;
+}
+.button-container button {
+    background-color: #00796b;
+    margin-top: 20px;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+.button-container button:hover {
+    background-color: #004d40;
+    transform: scale(1.1);
+}

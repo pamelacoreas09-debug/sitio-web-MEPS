@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    color: #004d40;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+header img {
+    height: 90px; /* Tamaño aumentado */
+    border-radius: 50%; /* Hace la imagen circular */
+}
+.title-container {
+    padding: 10px;
+    border-radius: 5px;
+}
+main {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja-registro{
+    height: 100%;
+    width: 30%;
+    text-align: center;
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    color: white;
+    background: linear-gradient(to right, rgb(137, 145, 237), rgb(245, 124, 227));
+}
+
+
+.input-xd{
+    background: rgb(174, 223, 242);
+    font-size: 20px;
+    border: none;
+    height: 25px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+    padding: 5px 15px;
+}
+.iconos-campos{
+    position: absolute;
+    right: 555px;
+    transform: translateY(100%);
+}
+.olvidar-contraseña{
+    text-decoration: none;
+    color: white;
+}
+.olvidar-contraseña:hover{
+    text-decoration: underline;
+    color: rgb(49, 64, 73);
+}
+.boton-enviar-formulario{
+    background: linear-gradient(to right, rgb(11, 18, 117), rgb(22, 183, 236));
+    color: white;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+.boton-enviar-formulario:hover{
+    background: rgb(198, 196, 237);
+    transform: scale(1.1);
+}
+.olvidar-contraseña{
+    font-size: 20px;
+}
+
+.button-container {
+    text-align: left;
+    margin: 20px;
+}
+.button-container button {
+    background-color: #00796b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+.button-container button:hover {
+    background-color: #004d40;
+    transform: scale(1.1);
+}

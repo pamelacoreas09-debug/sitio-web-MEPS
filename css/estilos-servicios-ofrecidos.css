@@ -1,0 +1,141 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    color: #004d40;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+header img {
+    height: 90px; /* Tamaño aumentado */
+    border-radius: 50%; /* Hace la imagen circular */
+}
+.title-container {
+    padding: 10px;
+    border-radius: 5px;
+}
+main {
+    padding: 20px;
+    height: 100%;
+}
+.info-section {
+    background-color: #b2dfdb;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.info-section h2 {
+    color: #004d40;
+    font-size: 2em;
+}
+h3{
+    margin-left: 620px;
+}
+.content-servicios{
+    background: #b2dfdb;
+    height: 100%;
+    padding: 10px;
+    margin-top: 20px;
+}
+.articulo-texto{
+    margin: 10px;
+    display: flex;
+    background: rgb(95, 216, 208);
+    border-radius: 5px;
+    padding: 10px;
+    text-align: justify;
+    border: 1px solid black;
+}
+.articulo-texto p{
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+    color: rgb(99, 18, 145);
+    margin-right: 5px;
+    margin-left: 20px;
+    background: linear-gradient(to right, rgb(221, 153, 255), rgb(154, 242, 255));
+    border-radius: 10px;
+}
+
+.span-imagen-libro{
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background: linear-gradient(to right, rgb(34, 0, 255), rgb(54, 228, 255));
+}
+.imagen-libro{
+    margin: 20px;
+}
+.span-imagen-manual{
+    height: 280px;
+    width: 280px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background: linear-gradient(to right, rgb(34, 0, 255), rgb(54, 228, 255));
+}
+.imagen-manual{
+    padding-left: 25px;
+    padding-top: 15px;
+    margin: 20px;
+    height: 210px;
+}
+.span-imagen-audiolibro{
+    height: 280px;
+    width: 280px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background: linear-gradient(to right, rgb(34, 0, 255), rgb(54, 228, 255));
+}
+.imagen-audiolibro{
+    padding-left: 15px;
+    padding-top: 15px;
+    margin: 20px;
+    height: 210px;
+}
+.span-imagen-revista{
+    height: 280px;
+    width: 280px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background: linear-gradient(to right, rgb(34, 0, 255), rgb(54, 228, 255));
+}
+.imagen-revista{
+    padding-left: 15px;
+    padding-top: 15px;
+    margin: 20px;
+    height: 210px;
+}
+
+
+
+
+.button-container {
+    text-align: left;
+    margin: 20px;
+}
+.button-container button {
+    background-color: #00796b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+.button-container button:hover {
+    background-color: #004d40;
+    transform: scale(1.1);
+}
